@@ -1,11 +1,11 @@
-# Motiva Autos — Customer and Vehicle Sales Analysis
+# Motiva Autos: Customer and Vehicle Sales Analysis
 
 **Tools:** SQL (joins, aggregation, HAVING)
 **Role:** SQL practice case study
 
 ## Problem
 
-A car dealership's order history sits across separate customer, order and vehicle tables. Answering ordinary commercial questions — which customers order the most, which models generate the most revenue, which individual orders are unusually large — means joining them correctly first, every time.
+A car dealership's order history sits across separate customer, order and vehicle tables. Answering ordinary commercial questions (which customers order the most, which models generate the most revenue, which individual orders are unusually large) means joining them correctly first, every time.
 
 ## Approach
 
@@ -23,7 +23,7 @@ Applied across three queries:
 
 ## Recommendation
 
-The five-step method (question → tables → relationship → join → adjust) is the actual transferable skill here — it applies to any new sales schema, not just this one, and is the habit worth carrying into a live analyst role.
+The five-step method (question → tables → relationship → join → adjust) is the actual transferable skill here: it applies to any new sales schema, not just this one, and is the habit worth carrying into a live analyst role.
 
 ---
 

@@ -1,4 +1,4 @@
-# Arctiq Media Co. — Marketing Performance Dashboard
+# Arctiq Media Co.: Marketing Performance Dashboard
 
 **Tools:** Tableau Public
 **Role:** Data Analyst training project (rebuilt to a set specification)
@@ -7,7 +7,7 @@
 
 ## Problem
 
-Arctiq Media Co. (a training dataset modelling a marketing agency serving six clients across 13 countries) needed its performance data turned into something a manager could actually use in a meeting — not just a chart, but a dashboard with headline KPIs, the ability to filter by year, channel, client and HQ country, and a clear path from traffic through to conversion.
+Arctiq Media Co. (a training dataset modelling a marketing agency serving six clients across 13 countries) needed its performance data turned into something a manager could actually use in a meeting, not just a chart, but a dashboard with headline KPIs, the ability to filter by year, channel, client and HQ country, and a clear path from traffic through to conversion.
 
 ## Approach
 
@@ -23,7 +23,7 @@ Built in Tableau Public across two linked tabs, Overview and Analytics:
 
 ![Arctiq Marketing Performance Overview](assets/arctiq-overview.png)
 
-The blended, headline numbers look healthy — Total Revenue 338,080, ROI 32.6% (+385% vs prior year), Conversions 13,526 (+51.2%) — but that average hides a real split underneath it:
+The blended, headline numbers look healthy (Total Revenue 338,080, ROI 32.6% at +385% vs prior year, Conversions 13,526 at +51.2%), but that average hides a real split underneath it:
 
 - **Email is the only channel with a positive ROI.** Google Ads, Instagram, Facebook and SMS all show negative ROI, ranging from -40% (Google Ads) down to -92% (SMS).
 - **CPA fell 17.8%** even as ad spend rose 24.2%, which means the efficiency gain is being driven almost entirely by the one strong channel, not by spend overall becoming more efficient.

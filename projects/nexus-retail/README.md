@@ -1,15 +1,15 @@
-# Nexus Retail — Releasing Cash from Slow-Moving Stock
+# Nexus Retail: Releasing Cash from Slow-Moving Stock
 
 **Tools:** PostgreSQL · SQL (window functions, CTEs, correlated subqueries) · Power BI
 **Role:** Independent capstone project
 
 ## Problem
 
-Nexus Retail Group is a direct-to-consumer electronics retailer based in Ontario, Canada (250+ employees, founded 2018). Across four product categories — electronics, smartphones, laptops and home appliances — the business had **CA$8.13M tied up in stock**, but no clear, evidenced view of *where* that cash was stuck or *why*: was it slow-moving inventory, weak promotions, or the business simply not reacting to economic conditions like inflation and GDP?
+Nexus Retail Group is a direct-to-consumer electronics retailer based in Ontario, Canada (250+ employees, founded 2018). Across four product categories (electronics, smartphones, laptops and home appliances), the business had **CA$8.13M tied up in stock**, but no clear, evidenced view of *where* that cash was stuck or *why*: was it slow-moving inventory, weak promotions, or the business simply not reacting to economic conditions like inflation and GDP?
 
 ## Approach
 
-Three tables — 1,500 sales records, 1,375 products, and 1,019 days of economic indicators (inflation, GDP, seasonality) — were restored into PostgreSQL and joined to answer nine specific business questions, each tied to a named assumption agreed up front (e.g. "high inflation" = inflation ≥ 3%, "slow-moving product" = sold only once in five years, "expensive product" = cost above the dataset average).
+Three tables were restored into PostgreSQL and joined: 1,500 sales records, 1,375 products, and 1,019 days of economic indicators (inflation, GDP, seasonality). They were used to answer nine specific business questions, each tied to a named assumption agreed up front (e.g. "high inflation" = inflation ≥ 3%, "slow-moving product" = sold only once in five years, "expensive product" = cost above the dataset average).
 
 Techniques used across the nine queries:
 - `RANK()` / `DENSE_RANK()` and `PARTITION BY` for tiered comparisons
@@ -23,18 +23,18 @@ The nine queries and their results were then brought together in a Power BI dash
 
 ## Findings
 
-- **91.5% of all 1,375 products sold only once** in five years, and those slow movers hold **CA$6.83M of the CA$8.13M** total stock value — the problem is concentrated, not spread evenly.
-- **Promotions show no measurable lift**: products on promotion sold at 1.09 units/product on average, against 1.07–1.13 for products never promoted — and promotion share barely shifts between peak season (48.4%) and slow season (48.3%), so promotions aren't even timed to demand.
-- **Laptops are the most inflation-sensitive category** — sales fall by 17 units (-8.5%) once inflation reaches 3% or higher, while electronics sales actually rise.
-- **Ordering barely reacts to the economy**: 49% of cash tied up in stock sits in low-GDP months versus 51% in high-GDP months — almost no difference, despite GDP being a leading indicator the business already tracks.
+- **91.5% of all 1,375 products sold only once** in five years, and those slow movers hold **CA$6.83M of the CA$8.13M** total stock value: the problem is concentrated, not spread evenly.
+- **Promotions show no measurable lift**: products on promotion sold at 1.09 units/product on average, against 1.07–1.13 for products never promoted; promotion share barely shifts between peak season (48.4%) and slow season (48.3%), so promotions aren't even timed to demand.
+- **Laptops are the most inflation-sensitive category**: sales fall by 17 units (-8.5%) once inflation reaches 3% or higher, while electronics sales actually rise.
+- **Ordering barely reacts to the economy**: 49% of cash tied up in stock sits in low-GDP months versus 51% in high-GDP months; almost no difference, despite GDP being a leading indicator the business already tracks.
 - Stock consistently **peaks in October**, the only month to appear in the top four by units held in every year of the dataset.
 
 ## Recommendation
 
-1. **Review stock limits product by product**, starting with the ten slowest movers, which alone hold CA$189K — pause reorders until each is justified.
+1. **Review stock limits product by product**, starting with the ten slowest movers, which alone hold CA$189K; pause reorders until each is justified.
 2. **Order less ahead of the August–October build-up**, once supplier lead times are confirmed; waiting until October is too late.
 3. **Use 3% inflation as an ordering trigger** for laptops specifically, and sell down existing electronics stock before buying more.
-4. **Test promotions before spending further** — pause them on a slice of electronics, compare against a control group, and only reinstate spend where a real lift shows up.
+4. **Test promotions before spending further**: pause them on a slice of electronics, compare against a control group, and only reinstate spend where a real lift shows up.
 
 Decision needed now, as put to the business: approve the stock review, beginning with the ten slowest-moving products.
 

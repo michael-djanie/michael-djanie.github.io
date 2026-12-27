@@ -1,11 +1,11 @@
-# Grand Stay Hotel — Bookings, Pricing and Reconciliation
+# Grand Stay Hotel: Bookings, Pricing and Reconciliation
 
 **Tools:** SQL (joins, window functions, date functions)
 **Role:** SQL practice case study
 
 ## Problem
 
-A hotel group's data is split across four tables — bookings, rooms, guests and payments — with no single view answering the questions a revenue manager actually asks day to day: which rooms earn the most, which guests never come back, which booking channels are busiest, and whether every payment actually matches a booking.
+A hotel group's data is split across four tables (bookings, rooms, guests and payments), with no single view answering the questions a revenue manager actually asks day to day: which rooms earn the most, which guests never come back, which booking channels are busiest, and whether every payment actually matches a booking.
 
 ## Approach
 
@@ -27,7 +27,7 @@ Working across the four linked tables, each question was solved with a different
 
 ## Recommendation
 
-Run the payments-to-bookings `FULL OUTER JOIN` as a standing monthly check rather than a one-off query — it's the cheapest way to catch a billing mismatch before it reaches a guest or an auditor, and it costs nothing extra once the join is written.
+Run the payments-to-bookings `FULL OUTER JOIN` as a standing monthly check rather than a one-off query: it's the cheapest way to catch a billing mismatch before it reaches a guest or an auditor, and it costs nothing extra once the join is written.
 
 ---
 
