@@ -1,4 +1,4 @@
-# Michael Djanie — Data & Commercial Analyst Portfolio
+# Michael Djanie | Data & Commercial Analyst Portfolio
 
 Live site: **https://michael-djanie.github.io**
 
