@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Michael Djanie — Data &amp; Commercial Analyst</title>
+<meta name="description" content="Data analyst portfolio: SQL, Power BI, Excel and Tableau projects in customer and commercial analytics, built on a decade of digital marketing experience.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#121821;
+    --bg-raised:#1a2330;
+    --bg-sunken:#0c1117;
+    --line:rgba(236,232,222,0.10);
+    --line-strong:rgba(236,232,222,0.18);
+    --ink:#ece8de;
+    --ink-dim:#aab0b8;
+    --muted:#747d87;
+    --brass:#cf9a4c;
+    --brass-dim:#9c7638;
+    --teal:#6fb3ac;
+    --red:#c06456;
+    --radius:2px;
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Public Sans',system-ui,sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  /* faint ledger-grid texture */
+  body{
+    background-image:
+      linear-gradient(var(--line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size: 100% 44px, 120px 100%;
+    background-position: 0 0, 0 0;
+    background-attachment: fixed;
+  }
+  h1,h2,h3{font-family:'Lora',serif; font-weight:600; margin:0; letter-spacing:-0.01em;}
+  a{color:inherit}
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 28px;}
+  .mono{font-family:'IBM Plex Mono',monospace;}
+
+  /* header */
+  header.site{
+    position:sticky; top:0; z-index:20;
+    background:rgba(18,24,33,0.88);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line);
+  }
+  header.site .wrap{
+    display:flex; align-items:center; justify-content:space-between;
+    height:64px;
+  }
+  .brand{
+    font-family:'Lora',serif; font-weight:600; font-size:1.05rem;
+    text-decoration:none; color:var(--ink);
+  }
+  nav.main a{
+    text-decoration:none; color:var(--ink-dim); font-size:0.92rem;
+    margin-left:26px; transition:color .15s;
+  }
+  nav.main a:hover{color:var(--brass)}
+  nav.main{display:flex; align-items:center;}
+
+  /* hero */
+  .hero{padding:84px 0 64px; border-bottom:1px solid var(--line);}
+  .hero .eyebrow{
+    font-family:'IBM Plex Mono',monospace; font-size:0.78rem;
+    color:var(--brass); letter-spacing:0.02em; margin-bottom:18px;
+  }
+  .hero h1{
+    font-size:clamp(2.1rem, 4vw, 3.1rem); line-height:1.12; max-width:17ch;
+  }
+  .hero p.lede{
+    margin-top:22px; max-width:56ch; color:var(--ink-dim); font-size:1.08rem;
+  }
+  .hero .links{margin-top:30px; display:flex; gap:14px; flex-wrap:wrap;}
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    padding:10px 18px; border-radius:var(--radius);
+    font-size:0.92rem; text-decoration:none; font-weight:500;
+    border:1px solid var(--line-strong);
+  }
+  .btn.primary{background:var(--brass); color:var(--bg-sunken); border-color:var(--brass);}
+  .btn.primary:hover{background:#e0ad63;}
+  .btn.ghost{color:var(--ink); }
+  .btn.ghost:hover{border-color:var(--brass); color:var(--brass);}
+
+  /* ledger strip */
+  .ledger{
+    border-bottom:1px solid var(--line);
+    background:var(--bg-sunken);
+    overflow:hidden;
+    white-space:nowrap;
+  }
+  .ledger-track{
+    display:inline-flex;
+    animation: scroll 42s linear infinite;
+    padding:16px 0;
+  }
+  .ledger:hover .ledger-track{animation-play-state:paused;}
+  .ledger-item{
+    font-family:'IBM Plex Mono',monospace; font-size:0.85rem;
+    color:var(--ink-dim); padding:0 32px; border-right:1px solid var(--line);
+    display:inline-flex; align-items:baseline; gap:8px;
+  }
+  .ledger-item b{color:var(--brass); font-weight:500;}
+  @keyframes scroll{
+    0%{transform:translateX(0);}
+    100%{transform:translateX(-50%);}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .ledger-track{animation:none;}
+  }
+
+  /* section headings */
+  .section{padding:72px 0;}
+  .section + .section{border-top:1px solid var(--line);}
+  .section-head{margin-bottom:40px; max-width:62ch;}
+  .section-head .kicker{
+    font-family:'IBM Plex Mono',monospace; font-size:0.78rem; color:var(--brass);
+    display:block; margin-bottom:10px;
+  }
+  .section-head h2{font-size:1.7rem;}
+  .section-head p{color:var(--ink-dim); margin-top:12px;}
+
+  /* project cards */
+  .project{
+    border:1px solid var(--line); border-radius:var(--radius);
+    background:var(--bg-raised); margin-bottom:28px; overflow:hidden;
+  }
+  .project.featured{border-color:var(--brass-dim);}
+  .project .body{padding:32px;}
+  .project .tag-row{
+    display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:14px;
+  }
+  .project .lead-badge{
+    font-family:'IBM Plex Mono',monospace; font-size:0.72rem; color:var(--bg-sunken);
+    background:var(--brass); padding:3px 9px; border-radius:var(--radius); letter-spacing:0.03em;
+  }
+  .tool-badge{
+    font-family:'IBM Plex Mono',monospace; font-size:0.72rem; color:var(--ink-dim);
+    border:1px solid var(--line-strong); padding:3px 9px; border-radius:var(--radius);
+  }
+  .project h3{font-size:1.4rem; margin-bottom:10px;}
+  .project .prob{color:var(--ink-dim); max-width:72ch; margin-bottom:18px;}
+  .project .grid-pafr{
+    display:grid; grid-template-columns:repeat(3, 1fr); gap:22px; margin-top:20px;
+  }
+  .project .pafr-col .h{
+    font-family:'IBM Plex Mono',monospace; font-size:0.72rem; color:var(--brass);
+    text-transform:uppercase; letter-spacing:0.04em; display:block; margin-bottom:8px;
+  }
+  .project .pafr-col p{font-size:0.92rem; color:var(--ink-dim); margin:0;}
+  .project .shot{width:100%; display:block; border-top:1px solid var(--line);}
+  .project .foot{
+    display:flex; justify-content:space-between; align-items:center;
+    padding:18px 32px; border-top:1px solid var(--line); background:var(--bg-sunken);
+  }
+  .project .foot a{
+    text-decoration:none; color:var(--teal); font-size:0.9rem; font-weight:500;
+  }
+  .project .foot a:hover{color:var(--brass);}
+  .metric-pill{font-family:'IBM Plex Mono',monospace; font-size:0.78rem; color:var(--muted);}
+
+  .projects-grid{display:grid; grid-template-columns:1fr; gap:0;}
+  @media (min-width:860px){
+    .project:not(.featured) .grid-pafr{grid-template-columns:repeat(2,1fr);}
+  }
+
+  /* about */
+  .about-grid{display:grid; grid-template-columns:1.1fr 1fr; gap:48px; align-items:start;}
+  @media (max-width:800px){.about-grid{grid-template-columns:1fr;}}
+  .about p{color:var(--ink-dim); max-width:60ch;}
+  .about p + p{margin-top:16px;}
+  .facts{border:1px solid var(--line); border-radius:var(--radius); background:var(--bg-raised);}
+  .facts dt{
+    font-family:'IBM Plex Mono',monospace; font-size:0.72rem; color:var(--brass);
+    padding:16px 20px 2px;
+  }
+  .facts dd{margin:0; padding:0 20px 16px; color:var(--ink-dim); font-size:0.92rem; border-bottom:1px solid var(--line);}
+  .facts div:last-child dd{border-bottom:none;}
+
+  /* footer */
+  footer{border-top:1px solid var(--line); padding:48px 0; background:var(--bg-sunken);}
+  footer .wrap{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px;}
+  footer p{margin:0; color:var(--muted); font-size:0.88rem;}
+  footer nav a{margin-left:0; margin-right:22px; text-decoration:none; color:var(--ink-dim); font-size:0.9rem;}
+  footer nav a:hover{color:var(--brass);}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a href="#top" class="brand">Michael Djanie</a>
+    <nav class="main">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <span class="eyebrow">DATA · COMMERCIAL · CUSTOMER INSIGHTS ANALYTICS</span>
+    <h1>Ten years reading markets. Now reading the data behind them.</h1>
+    <p class="lede">
+      I spent a decade as a marketing executive — brand, SEO, CRM, GA4 reporting — before training as a data analyst
+      to answer the questions that marketing dashboards could only gesture at. These five projects are that transition
+      in practice: SQL, Power BI, Excel and Tableau work built on a real commercial instinct for what a business
+      actually needs to know.
+    </p>
+    <div class="links">
+      <a class="btn primary" href="#projects">See the projects</a>
+      <a class="btn ghost" href="https://github.com/michael-djanie" target="_blank" rel="noopener">GitHub profile</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/michael-djanie/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<div class="ledger" aria-hidden="true">
+  <div class="ledger-track">
+    <span class="ledger-item"><b>CA$8.13M</b> stock cash traced — Nexus Retail</span>
+    <span class="ledger-item"><b>91.5%</b> of products sold only once — Nexus Retail</span>
+    <span class="ledger-item"><b>~41,000</b> sessions cleaned and audited — Northern Flags</span>
+    <span class="ledger-item"><b>8 → 1</b> inconsistent value formats resolved per field — Northern Flags</span>
+    <span class="ledger-item"><b>9</b> SQL business questions, each with a named assumption — Nexus Retail</span>
+    <span class="ledger-item"><b>338,080</b> revenue analysed, 6 clients, 13 countries — Arctiq</span>
+    <span class="ledger-item"><b>4</b> join types used deliberately — Grand Stay Hotel</span>
+    <span class="ledger-item"><b>-92%</b> ROI on the weakest channel, found under a healthy blended average — Arctiq</span>
+    <!-- duplicate for seamless loop -->
+    <span class="ledger-item"><b>CA$8.13M</b> stock cash traced — Nexus Retail</span>
+    <span class="ledger-item"><b>91.5%</b> of products sold only once — Nexus Retail</span>
+    <span class="ledger-item"><b>~41,000</b> sessions cleaned and audited — Northern Flags</span>
+    <span class="ledger-item"><b>8 → 1</b> inconsistent value formats resolved per field — Northern Flags</span>
+    <span class="ledger-item"><b>9</b> SQL business questions, each with a named assumption — Nexus Retail</span>
+    <span class="ledger-item"><b>338,080</b> revenue analysed, 6 clients, 13 countries — Arctiq</span>
+    <span class="ledger-item"><b>4</b> join types used deliberately — Grand Stay Hotel</span>
+    <span class="ledger-item"><b>-92%</b> ROI on the weakest channel, found under a healthy blended average — Arctiq</span>
+  </div>
+</div>
+
+<section class="section" id="projects">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">PROJECTS</span>
+      <h2>Five projects, one method</h2>
+      <p>Every project below follows the same structure: the problem as it was actually framed, the approach taken,
+      what the data showed, and what I'd recommend doing about it.</p>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- NEXUS: FEATURED -->
+      <article class="project featured">
+        <div class="body">
+          <div class="tag-row">
+            <span class="lead-badge">LEAD PROJECT</span>
+            <span class="tool-badge">PostgreSQL</span>
+            <span class="tool-badge">SQL</span>
+            <span class="tool-badge">Power BI</span>
+          </div>
+          <h3>Nexus Retail — Releasing Cash from Slow-Moving Stock</h3>
+          <p class="prob">
+            Nexus Retail had CA$8.13M tied up in stock with no evidenced view of why. Nine SQL questions across
+            1,500 sales, 1,375 products and 1,019 days of economic data found that 91.5% of products had sold only
+            once — holding CA$6.83M of that cash — while promotions showed no measurable lift and ordering barely
+            reacted to GDP.
+          </p>
+          <div class="grid-pafr">
+            <div class="pafr-col">
+              <span class="h">Finding</span>
+              <p>91.5% of products sold once, holding CA$6.83M of CA$8.13M in stock; laptops fall hardest under inflation.</p>
+            </div>
+            <div class="pafr-col">
+              <span class="h">Recommendation</span>
+              <p>Review stock limits product by product, starting with the ten slowest movers; order less ahead of the Oct peak.</p>
+            </div>
+            <div class="pafr-col">
+              <span class="h">Decision needed</span>
+              <p>Approve the stock review, beginning with the ten slowest-moving products (CA$189K tied up).</p>
+            </div>
+          </div>
+        </div>
+        <div class="foot">
+          <span class="metric-pill">9 queries · window functions, CTEs, correlated subqueries</span>
+          <a href="https://github.com/michael-djanie/michael-djanie.github.io/tree/main/projects/nexus-retail" target="_blank" rel="noopener">View project →</a>
+        </div>
+      </article>
+
+      <!-- GRAND STAY HOTEL -->
+      <article class="project">
+        <div class="body">
+          <div class="tag-row">
+            <span class="tool-badge">SQL</span>
+            <span class="tool-badge">Joins</span>
+            <span class="tool-badge">Window functions</span>
+          </div>
+          <h3>Grand Stay Hotel — Bookings, Pricing and Reconciliation</h3>
+          <p class="prob">
+            Booking, room, guest and payment data sat in four disconnected tables. Pricing tiers, corporate-client
+            segments, and a full payments-to-bookings reconciliation were built using all four join types.
+          </p>
+          <div class="grid-pafr">
+            <div class="pafr-col">
+              <span class="h">Finding</span>
+              <p>A FULL OUTER JOIN reconciliation surfaced bookings with no matching payment, and payments with no matching booking.</p>
+            </div>
+            <div class="pafr-col">
+              <span class="h">Recommendation</span>
+              <p>Run that reconciliation as a standing monthly check — the cheapest way to catch a billing mismatch early.</p>
+            </div>
+          </div>
+        </div>
+        <div class="foot">
+          <span class="metric-pill">INNER · LEFT · RIGHT · FULL OUTER</span>
+          <a href="https://github.com/michael-djanie/michael-djanie.github.io/tree/main/projects/grand-stay-hotel" target="_blank" rel="noopener">View project →</a>
+        </div>
+      </article>
+
+      <!-- MOTIVA AUTOS -->
+      <article class="project">
+        <div class="body">
+          <div class="tag-row">
+            <span class="tool-badge">SQL</span>
+            <span class="tool-badge">Aggregation</span>
+            <span class="tool-badge">HAVING</span>
+          </div>
+          <h3>Motiva Autos — Customer and Vehicle Sales Analysis</h3>
+          <p class="prob">
+            A dealership's customer, order and vehicle tables needed joining correctly to answer ordinary commercial
+            questions: top customers by order count, revenue by vehicle, and orders performing above average.
+          </p>
+          <div class="grid-pafr">
+            <div class="pafr-col">
+              <span class="h">Finding</span>
+              <p>HAVING SUM(sales) &gt; AVG(sales) reliably isolates above-average orders without a separate average query.</p>
+            </div>
+            <div class="pafr-col">
+              <span class="h">Recommendation</span>
+              <p>The five-step method behind every query here — question, tables, relationship, join, adjust — carries to any new schema.</p>
+            </div>
+          </div>
+        </div>
+        <div class="foot">
+          <span class="metric-pill">JOIN · COUNT DISTINCT · GROUP BY</span>
+          <a href="https://github.com/michael-djanie/michael-djanie.github.io/tree/main/projects/motiva-autos" target="_blank" rel="noopener">View project →</a>
+        </div>
+      </article>
+
+      <!-- NORTHERN FLAGS -->
+      <article class="project">
+        <div class="body">
+          <div class="tag-row">
+            <span class="tool-badge">Excel</span>
+            <span class="tool-badge">GA4</span>
+            <span class="tool-badge">Data cleaning</span>
+          </div>
+          <h3>Northern Flags — GA4 Channel Performance: Cleaning and Dashboard</h3>
+          <p class="prob">
+            A ~41,000-session GA4 export recorded the same engagement status eight different ways and had a stray
+            header row baked into the data as text. Cleaned column by column, with a full audit trail, before any
+            dashboard was built on top of it.
+          </p>
+          <div class="grid-pafr">
+            <div class="pafr-col">
+              <span class="h">Finding</span>
+              <p>Inconsistent encodings are invisible in a pivot table until totals stop reconciling with the platform's own numbers.</p>
+            </div>
+            <div class="pafr-col">
+              <span class="h">Recommendation</span>
+              <p>Any recurring GA4 export should go through a standing cleaning and validation step before it reaches a dashboard.</p>
+            </div>
+          </div>
+        </div>
+        <div class="foot">
+          <span class="metric-pill">LET · IFS · cleaning log · data dictionary</span>
+          <a href="https://github.com/michael-djanie/michael-djanie.github.io/tree/main/projects/northern-flags" target="_blank" rel="noopener">View project →</a>
+        </div>
+      </article>
+
+      <!-- ARCTIQ -->
+      <article class="project">
+        <img class="shot" src="projects/arctiq-dashboard/assets/arctiq-overview.png" alt="Arctiq Media Co. marketing performance dashboard in Tableau, showing revenue, ROI, channel performance and conversion funnel">
+        <div class="body">
+          <div class="tag-row">
+            <span class="tool-badge">Tableau Public</span>
+            <span class="tool-badge">KPI design</span>
+            <span class="tool-badge">Filtering</span>
+          </div>
+          <h3>Arctiq Media Co. — Marketing Performance Dashboard</h3>
+          <p class="prob">
+            A blended ROI of 32.6% looked healthy on the surface. Breaking it down by channel showed Email as the
+            only channel in positive territory, with four others losing money underneath a reassuring headline number.
+          </p>
+          <div class="grid-pafr">
+            <div class="pafr-col">
+              <span class="h">Finding</span>
+              <p>Google Ads, Instagram, Facebook and SMS all show negative ROI (-40% to -92%) despite a positive blended average.</p>
+            </div>
+            <div class="pafr-col">
+              <span class="h">Recommendation</span>
+              <p>Shift spend toward Email and require every other channel's budget to justify itself on its own numbers.</p>
+            </div>
+          </div>
+        </div>
+        <div class="foot">
+          <span class="metric-pill">Overview + Analytics tabs · live filters</span>
+          <a href="https://public.tableau.com/app/profile/michael.djanie/viz/Arctiq_Marketing_Performance_Dashboard/Overview" target="_blank" rel="noopener">View live dashboard →</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about">
+        <span class="kicker" style="font-family:'IBM Plex Mono',monospace;font-size:.78rem;color:var(--brass);display:block;margin-bottom:10px;">ABOUT</span>
+        <h2 style="font-size:1.7rem;margin-bottom:18px;">From brand and performance marketing to analytics</h2>
+        <p>
+          I've spent the past decade as a marketing executive across branding, SEO/AI-SEO, website management,
+          GA4/GSC, content and CRM &amp; email marketing — most recently with FaberExposize UK, working on Northern
+          Flags Ltd's digital marketing. That work meant building GA4 and CRM dashboards for other people to act on,
+          which is what pushed me toward wanting to own the analysis itself, not just commission it.
+        </p>
+        <p>
+          I'm currently finishing a postgraduate degree at Teesside University and training as a data analyst with
+          10 Analytics, building toward commercial, growth and customer-insights analyst roles in the UK. Alongside
+          this, I'm a governor at Brian Jackson College, part of the Fresh Futures charity (charity no. 288125).
+        </p>
+      </div>
+      <dl class="facts">
+        <div><dt>Based in</dt><dd>United Kingdom</dd></div>
+        <div><dt>Core tools</dt><dd>SQL, Power BI, Excel, Tableau</dd></div>
+        <div><dt>Background</dt><dd>Marketing Executive — Branding, SEO/AI-SEO, GA4/GSC, CRM &amp; Email Marketing</dd></div>
+        <div><dt>Currently</dt><dd>Postgraduate study, Teesside University · Data Analyst training, 10 Analytics</dd></div>
+        <div><dt>Targeting</dt><dd>Commercial Analyst · Growth Analyst · Customer Insights Analyst</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <p>Michael Djanie · mkdjanie@gmail.com</p>
+    <nav>
+      <a href="https://www.linkedin.com/in/michael-djanie/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/michael-djanie" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:mkdjanie@gmail.com">Email</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
