@@ -31,12 +31,14 @@ The nine queries and their results were then brought together in a Power BI dash
 
 ## Recommendation
 
-1. **Review stock limits product by product**, starting with the ten slowest movers, which alone hold CA$189K; pause reorders until each is justified.
-2. **Order less ahead of the August–October build-up**, once supplier lead times are confirmed; waiting until October is too late.
-3. **Use 3% inflation as an ordering trigger** for laptops specifically, and sell down existing electronics stock before buying more.
-4. **Test promotions before spending further**: pause them on a slice of electronics, compare against a control group, and only reinstate spend where a real lift shows up.
+Based on what the data shows, here's what I'd suggest to the Executive Committee:
 
-Decision needed now, as put to the business: approve the stock review, beginning with the ten slowest-moving products.
+1. **Review stock limits product by product**, starting with the ten slowest movers, which alone hold CA$189K, rather than reordering on a fixed schedule.
+2. **Order less ahead of the August–October build-up**, if supplier lead times allow it, since waiting until October looks too late.
+3. **Treat 3% inflation as a signal to slow laptop orders specifically**, and sell down existing electronics stock before buying more.
+4. **Test promotions on a slice of electronics before spending further on them**, since the data doesn't show a lift to justify the current level of spend.
+
+I'd frame the first ask to the business as approving a stock review, starting with those ten slowest-moving products, a small, low-risk first step rather than a wholesale change.
 
 ---
 

@@ -9,10 +9,12 @@ marketing). Projects in SQL, Power BI, Excel and Tableau, aimed at commercial, g
 
 | Project | Tools | Summary |
 |---|---|---|
+| [Shopora](projects/shopora) | Excel, Power BI | Lead project: found that discounts and refunds cost Shopora £240K, 1.5× its £164K net profit. |
 | [Nexus Retail](projects/nexus-retail) | PostgreSQL, SQL, Power BI | Lead project: traced CA$8.13M of stock cash to find 91.5% of products had sold only once. |
-| [Grand Stay Hotel](projects/grand-stay-hotel) | SQL | Booking/room/guest/payment reconciliation using all four join types. |
-| [Motiva Autos](projects/motiva-autos) | SQL | Customer and vehicle sales analysis, aggregation and HAVING. |
-| [Northern Flags](projects/northern-flags) | Excel, GA4 | Cleaned and audited a ~41,000-session GA4 export before dashboarding it. |
+| [Northern Flags](projects/northern-flags) | Excel, Power BI, GA4 | Cleaned a ~41K-session GA4 export and built a three-page website performance dashboard. |
 | [Arctiq Dashboard](projects/arctiq-dashboard) | Tableau Public | Marketing performance dashboard: found a blended ROI hiding four loss-making channels. |
+| [Grand Stay Hotel](projects/grand-stay-hotel) | PostgreSQL, SQL | Booking/room/guest/payment reconciliation using all four join types. |
+| [Aurora Threads](projects/aurora-threads) | Power BI | Caught a tripled dataset before it reached a dashboard. |
+| [Deskify](projects/deskify) | Power BI | Profit analysis across product, region and customer segment. |
 
 Each project folder has its own write-up: problem, approach, findings, recommendation.

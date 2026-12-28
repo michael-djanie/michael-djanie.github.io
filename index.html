@@ -217,10 +217,10 @@
     <span class="eyebrow">DATA · COMMERCIAL · CUSTOMER INSIGHTS ANALYTICS</span>
     <h1>Ten years reading markets. Now reading the data behind them.</h1>
     <p class="lede">
-      I spent a decade as a marketing executive (brand, SEO, CRM, GA4 reporting) before training as a data analyst
-      to answer the questions that marketing dashboards could only gesture at. These five projects are that transition
-      in practice: SQL, Power BI, Excel and Tableau work built on a real commercial instinct for what a business
-      actually needs to know.
+      I spent a decade as a marketing executive (brand, SEO, CRM, GA4 reporting) before training as a data analyst,
+      because I wanted to answer the questions marketing dashboards could only gesture at. The projects below are
+      what that's looked like in practice so far: SQL, Power BI, Excel and Tableau work, and a few mistakes I caught
+      and fixed along the way.
     </p>
     <div class="links">
       <a class="btn primary" href="#projects">See the projects</a>
@@ -232,23 +232,23 @@
 
 <div class="ledger" aria-hidden="true">
   <div class="ledger-track">
+    <span class="ledger-item"><b>£240K</b> cost of discounts and refunds, 1.5&times; net profit (Shopora)</span>
     <span class="ledger-item"><b>CA$8.13M</b> stock cash traced (Nexus Retail)</span>
     <span class="ledger-item"><b>91.5%</b> of products sold only once (Nexus Retail)</span>
-    <span class="ledger-item"><b>~41,000</b> sessions cleaned and audited (Northern Flags)</span>
-    <span class="ledger-item"><b>8 → 1</b> inconsistent value formats resolved per field (Northern Flags)</span>
-    <span class="ledger-item"><b>9</b> SQL business questions, each with a named assumption (Nexus Retail)</span>
+    <span class="ledger-item"><b>41K</b> real website sessions cleaned and dashboarded (Northern Flags)</span>
+    <span class="ledger-item"><b>93 &rarr; 31</b> rows, after catching a tripled dataset (Aurora Threads)</span>
     <span class="ledger-item"><b>338,080</b> revenue analysed, 6 clients, 13 countries (Arctiq)</span>
     <span class="ledger-item"><b>4</b> join types used deliberately (Grand Stay Hotel)</span>
-    <span class="ledger-item"><b>-92%</b> ROI on the weakest channel, found under a healthy blended average (Arctiq)</span>
+    <span class="ledger-item"><b>$1.52M</b> profit analysed across product and region (Deskify)</span>
     <!-- duplicate for seamless loop -->
+    <span class="ledger-item"><b>£240K</b> cost of discounts and refunds, 1.5&times; net profit (Shopora)</span>
     <span class="ledger-item"><b>CA$8.13M</b> stock cash traced (Nexus Retail)</span>
     <span class="ledger-item"><b>91.5%</b> of products sold only once (Nexus Retail)</span>
-    <span class="ledger-item"><b>~41,000</b> sessions cleaned and audited (Northern Flags)</span>
-    <span class="ledger-item"><b>8 → 1</b> inconsistent value formats resolved per field (Northern Flags)</span>
-    <span class="ledger-item"><b>9</b> SQL business questions, each with a named assumption (Nexus Retail)</span>
+    <span class="ledger-item"><b>41K</b> real website sessions cleaned and dashboarded (Northern Flags)</span>
+    <span class="ledger-item"><b>93 &rarr; 31</b> rows, after catching a tripled dataset (Aurora Threads)</span>
     <span class="ledger-item"><b>338,080</b> revenue analysed, 6 clients, 13 countries (Arctiq)</span>
     <span class="ledger-item"><b>4</b> join types used deliberately (Grand Stay Hotel)</span>
-    <span class="ledger-item"><b>-92%</b> ROI on the weakest channel, found under a healthy blended average (Arctiq)</span>
+    <span class="ledger-item"><b>$1.52M</b> profit analysed across product and region (Deskify)</span>
   </div>
 </div>
 
@@ -256,12 +256,49 @@
   <div class="wrap">
     <div class="section-head">
       <span class="kicker">PROJECTS</span>
-      <h2>Five projects, one method</h2>
-      <p>Every project below follows the same structure: the problem as it was actually framed, the approach taken,
-      what the data showed, and what I'd recommend doing about it.</p>
+      <h2>Seven projects, one method</h2>
+      <p>Each project below follows the same structure: the problem as it was framed, the approach I took,
+      what the data showed, and what I'd suggest doing about it. A couple of them are about a mistake I caught
+      rather than one I avoided. I think that's worth showing too.</p>
     </div>
 
     <div class="projects-grid">
+
+      <!-- SHOPORA: FEATURED -->
+      <article class="project featured">
+        <img class="shot" src="projects/shopora/assets/shopora-overview.png" alt="Shopora Executive Overview dashboard in Power BI, showing net revenue, net profit, margin, return rate and on-time delivery">
+        <div class="body">
+          <div class="tag-row">
+            <span class="lead-badge">LEAD PROJECT</span>
+            <span class="tool-badge">Excel</span>
+            <span class="tool-badge">Power BI</span>
+          </div>
+          <h3>Shopora: Where E-Commerce Growth Is Quietly Losing Money</h3>
+          <p class="prob">
+            Shopora's revenue had grown every year since 2024, but profit hadn't followed, and November-December
+            (its busiest months) were also its least profitable. A three-page Power BI dashboard traced it to
+            discounts and refunds costing £240K, 1.5&times; the company's £164K net profit.
+          </p>
+          <div class="grid-pafr">
+            <div class="pafr-col">
+              <span class="h">Finding</span>
+              <p>Peak season carries double the discount rate of the rest of the year, at a lower margin; discounts of 25%+ lose money outright.</p>
+            </div>
+            <div class="pafr-col">
+              <span class="h">Recommendation</span>
+              <p>Cap discounts rather than leave them to each product manager, and judge peak-season performance separately from margin.</p>
+            </div>
+            <div class="pafr-col">
+              <span class="h">Worth a closer look</span>
+              <p>Central and East regions break the delivery promise badly, and late deliveries clearly come back more often.</p>
+            </div>
+          </div>
+        </div>
+        <div class="foot">
+          <span class="metric-pill">10Alytics capstone · 3-page dashboard, 11 business questions</span>
+          <a href="https://github.com/michael-djanie/michael-djanie.github.io/tree/main/projects/shopora" target="_blank" rel="noopener">View project →</a>
+        </div>
+      </article>
 
       <!-- NEXUS: FEATURED -->
       <article class="project featured">
@@ -289,8 +326,8 @@
               <p>Review stock limits product by product, starting with the ten slowest movers; order less ahead of the Oct peak.</p>
             </div>
             <div class="pafr-col">
-              <span class="h">Decision needed</span>
-              <p>Approve the stock review, beginning with the ten slowest-moving products (CA$189K tied up).</p>
+              <span class="h">Suggested first step</span>
+              <p>Approve a stock review starting with the ten slowest-moving products (CA$189K tied up).</p>
             </div>
           </div>
         </div>
@@ -330,63 +367,34 @@
         </div>
       </article>
 
-      <!-- MOTIVA AUTOS -->
-      <article class="project">
-        <div class="body">
-          <div class="tag-row">
-            <span class="tool-badge">SQL</span>
-            <span class="tool-badge">Aggregation</span>
-            <span class="tool-badge">HAVING</span>
-          </div>
-          <h3>Motiva Autos: Customer and Vehicle Sales Analysis</h3>
-          <p class="prob">
-            A dealership's customer, order and vehicle tables needed joining correctly to answer ordinary commercial
-            questions: top customers by order count, revenue by vehicle, and orders performing above average.
-          </p>
-          <div class="grid-pafr">
-            <div class="pafr-col">
-              <span class="h">Finding</span>
-              <p>HAVING SUM(sales) &gt; AVG(sales) reliably isolates above-average orders without a separate average query.</p>
-            </div>
-            <div class="pafr-col">
-              <span class="h">Recommendation</span>
-              <p>The five-step method behind every query here (question, tables, relationship, join, adjust) carries to any new schema.</p>
-            </div>
-          </div>
-        </div>
-        <div class="foot">
-          <span class="metric-pill">JOIN · COUNT DISTINCT · GROUP BY</span>
-          <a href="https://github.com/michael-djanie/michael-djanie.github.io/tree/main/projects/motiva-autos" target="_blank" rel="noopener">View project →</a>
-        </div>
-      </article>
-
       <!-- NORTHERN FLAGS -->
       <article class="project">
+        <img class="shot" src="projects/northern-flags/assets/northern-flags-overview.png" alt="Northern Flags Website Performance 2025 dashboard in Power BI, showing sessions, engagement rate, conversion rate and revenue">
         <div class="body">
           <div class="tag-row">
             <span class="tool-badge">Excel</span>
+            <span class="tool-badge">Power BI</span>
             <span class="tool-badge">GA4</span>
-            <span class="tool-badge">Data cleaning</span>
           </div>
-          <h3>Northern Flags | GA4 Channel Performance: Cleaning and Dashboard</h3>
+          <h3>Northern Flags: Real Website Performance Analysis</h3>
           <p class="prob">
-            A ~41,000-session GA4 export recorded the same engagement status eight different ways and had a stray
-            header row baked into the data as text. Cleaned column by column, with a full audit trail, before any
-            dashboard was built on top of it.
+            Northern Flags Ltd needed a trustworthy view of 2025 website performance to help decide whether to keep
+            the current site or rebuild it. The raw ~41,000-session GA4 export recorded the same engagement status
+            eight different ways, so I cleaned it fully before building the dashboard on top.
           </p>
           <div class="grid-pafr">
             <div class="pafr-col">
               <span class="h">Finding</span>
-              <p>Inconsistent encodings are invisible in a pivot table until totals stop reconciling with the platform's own numbers.</p>
+              <p>One-page sessions convert at 5%; two or more pages convert at 63%. The second page view looks like the real turning point.</p>
             </div>
             <div class="pafr-col">
               <span class="h">Recommendation</span>
-              <p>Any recurring GA4 export should go through a standing cleaning and validation step before it reaches a dashboard.</p>
+              <p>Look at what's stopping people reaching a second page before considering a full rebuild.</p>
             </div>
           </div>
         </div>
         <div class="foot">
-          <span class="metric-pill">LET · IFS · cleaning log · data dictionary</span>
+          <span class="metric-pill">£2.68M revenue analysed · GA4 cleaning + Power BI build</span>
           <a href="https://github.com/michael-djanie/michael-djanie.github.io/tree/main/projects/northern-flags" target="_blank" rel="noopener">View project →</a>
         </div>
       </article>
@@ -422,6 +430,66 @@
         </div>
       </article>
 
+      <!-- AURORA THREADS -->
+      <article class="project">
+        <img class="shot" src="projects/aurora-threads/assets/aurora-threads-overview.png" alt="Aurora Threads Boutique dashboard in Power BI, corrected after removing tripled rows, showing 257 total quantity sold and 96K total revenue">
+        <div class="body">
+          <div class="tag-row">
+            <span class="tool-badge">Power BI</span>
+            <span class="tool-badge">Power Query</span>
+            <span class="tool-badge">Data quality</span>
+          </div>
+          <h3>Aurora Threads: Catching a Tripled Dataset Before It Reached a Recruiter</h3>
+          <p class="prob">
+            A small boutique dashboard's headline numbers didn't match its own 31-row source file. Checking the
+            model in Power Query found the data had been loaded three times over, inflating every total on the page.
+          </p>
+          <div class="grid-pafr">
+            <div class="pafr-col">
+              <span class="h">Finding</span>
+              <p>31 true sales rows had become 93 in the model; every downstream total was built on data that didn't exist.</p>
+            </div>
+            <div class="pafr-col">
+              <span class="h">Recommendation</span>
+              <p>Check a dashboard's totals against its source row count, especially after a file's been reloaded or re-exported.</p>
+            </div>
+          </div>
+        </div>
+        <div class="foot">
+          <span class="metric-pill">93 → 31 rows · corrected figures above</span>
+          <a href="https://github.com/michael-djanie/michael-djanie.github.io/tree/main/projects/aurora-threads" target="_blank" rel="noopener">View project →</a>
+        </div>
+      </article>
+
+      <!-- DESKIFY -->
+      <article class="project">
+        <img class="shot" src="projects/deskify/assets/deskify-overview.png" alt="Deskify Office Supplies dashboard in Power BI, showing profit by category, sub-category and shipping mode">
+        <div class="body">
+          <div class="tag-row">
+            <span class="tool-badge">Power BI</span>
+          </div>
+          <h3>Deskify: Where an Office Supplies Retailer Makes (and Loses) Money</h3>
+          <p class="prob">
+            $14.7M in revenue said little on its own about where Deskify's profit actually came from. A two-page
+            dashboard broke it down by category, sub-category, region and customer segment.
+          </p>
+          <div class="grid-pafr">
+            <div class="pafr-col">
+              <span class="h">Finding</span>
+              <p>Office Supplies drives 65% of profit from the lowest-revenue category; Copiers is the one sub-category losing money.</p>
+            </div>
+            <div class="pafr-col">
+              <span class="h">Recommendation</span>
+              <p>Look into why Copiers underperforms specifically, rather than treating the category as a whole as the problem.</p>
+            </div>
+          </div>
+        </div>
+        <div class="foot">
+          <span class="metric-pill">$1.52M profit analysed · product + customer views</span>
+          <a href="https://github.com/michael-djanie/michael-djanie.github.io/tree/main/projects/deskify" target="_blank" rel="noopener">View project →</a>
+        </div>
+      </article>
+
     </div>
   </div>
 </section>
@@ -435,8 +503,9 @@
         <p>
           I've spent the past decade as a marketing executive across branding, SEO/AI-SEO, website management,
           GA4/GSC, content and CRM &amp; email marketing, most recently with FaberExposize UK, working on Northern
-          Flags Ltd's digital marketing. That work meant building GA4 and CRM dashboards for other people to act on,
-          which is what pushed me toward wanting to own the analysis itself, not just commission it.
+          Flags Ltd's digital marketing. Building GA4 and CRM dashboards for other people to act on is what first
+          got me curious about the analysis behind them, and what eventually led me to want to learn it properly
+          myself.
         </p>
         <p>
           I'm currently finishing a postgraduate degree at Teesside University and training as a data analyst with

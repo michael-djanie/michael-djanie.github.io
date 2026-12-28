@@ -1,7 +1,7 @@
 # Grand Stay Hotel: Bookings, Pricing and Reconciliation
 
-**Tools:** SQL (joins, window functions, date functions)
-**Role:** SQL practice case study
+**Tools:** PostgreSQL, SQL (joins, window functions, date functions)
+**Role:** Independent capstone project (10Alytics Data Analytics programme)
 
 ## Problem
 
@@ -27,7 +27,7 @@ Working across the four linked tables, each question was solved with a different
 
 ## Recommendation
 
-Run the payments-to-bookings `FULL OUTER JOIN` as a standing monthly check rather than a one-off query: it's the cheapest way to catch a billing mismatch before it reaches a guest or an auditor, and it costs nothing extra once the join is written.
+I'd suggest running the payments-to-bookings `FULL OUTER JOIN` as a standing monthly check rather than a one-off query: it looks like a low-cost way to catch a billing mismatch before it reaches a guest or an auditor, and the join itself only needs writing once.
 
 ---
 

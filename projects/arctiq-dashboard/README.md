@@ -31,7 +31,7 @@ The blended, headline numbers look healthy (Total Revenue 338,080, ROI 32.6% at 
 
 ## Recommendation
 
-Don't read the blended ROI as a signal that current spend allocation is working. Shift budget away from the four underperforming channels toward Email, and require the remaining channel budgets to justify themselves individually rather than hiding behind a healthy-looking average.
+I'd treat the blended ROI with some caution here, since it's masking a fairly clear split underneath. My instinct would be to shift budget toward Email and ask the other four channels to justify their spend individually, rather than letting the strong average carry them.
 
 ---
 
