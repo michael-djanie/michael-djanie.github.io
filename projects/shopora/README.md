@@ -26,4 +26,4 @@ I'd start by capping discounts at 20% rather than letting each product manager s
 
 ---
 
-*Full dataset, Power BI file and dashboard PDF are in this folder. Figures are in GBP, as supplied in the original dataset.*
+*Full [dataset](Shopora_Dataset.xlsx), [Power BI file](Shopora_Capstone_Dashboard.pbix) and [dashboard PDF](Shopora_Capstone_Dashboard.pdf) are in this folder. Figures are in GBP, as supplied in the original dataset.*

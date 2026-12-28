@@ -26,4 +26,4 @@ I'd use this as a starting point to ask why Copiers lose money specifically (whe
 
 ---
 
-*Dashboard screenshot above. The Power BI file is in this folder.*
+*Dashboard screenshot above. The [Power BI file](Deskify_Dashboard.pbix) is in this folder; the underlying dataset is held inside it rather than as a separate file.*

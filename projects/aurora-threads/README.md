@@ -23,4 +23,4 @@ I'd check a dashboard's headline totals against its source row count before trus
 
 ---
 
-*Corrected dashboard screenshot above. The cleaned dataset and Power BI file are in this folder.*
+*Corrected dashboard screenshot above. [`Aurora_Threads_Dataset_Raw.xlsx`](Aurora_Threads_Dataset_Raw.xlsx) is the original source file described above, 93 rows that are 31 genuine sales tripled; it's included as-is so the duplication is checkable rather than just described. The corrected [Power BI file](Aurora_Threads_Dashboard.pbix) is also in this folder.*

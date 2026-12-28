@@ -35,4 +35,4 @@ I'd treat the blended ROI with some caution here, since it's masking a fairly cl
 
 ---
 
-*Dashboard screenshot above; the live, interactive version is linked at the top of this file.*
+*Dashboard screenshot above; the live, interactive version is linked at the top of this file. The [Tableau workbook](Arctiq_Marketing_Performance_Dashboard.twbx) is also in this folder.*

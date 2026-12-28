@@ -23,6 +23,8 @@ The nine queries and their results were then brought together in a Power BI dash
 
 ## Findings
 
+![Nexus Retail Group dashboard](assets/nexus-overview.png)
+
 - **91.5% of all 1,375 products sold only once** in five years, and those slow movers hold **CA$6.83M of the CA$8.13M** total stock value: the problem is concentrated, not spread evenly.
 - **Promotions show no measurable lift**: products on promotion sold at 1.09 units/product on average, against 1.07–1.13 for products never promoted; promotion share barely shifts between peak season (48.4%) and slow season (48.3%), so promotions aren't even timed to demand.
 - **Laptops are the most inflation-sensitive category**: sales fall by 17 units (-8.5%) once inflation reaches 3% or higher, while electronics sales actually rise.
@@ -42,4 +44,4 @@ I'd frame the first ask to the business as approving a stock review, starting wi
 
 ---
 
-*Full SQL, the Power BI file, and the original slide deck are in this folder. Dollar figures throughout are Canadian dollars, reflecting Nexus's Ontario base.*
+*Full SQL ([`nexus_retail_queries.sql`](nexus_retail_queries.sql)) and the full 20-page presentation ([`Nexus_Project_Presentation.pdf`](Nexus_Project_Presentation.pdf)) are in this folder, alongside the [dashboard export](Nexus_Project_Dashboard.pdf) shown above. The Power BI file is linked from the appendix of the presentation. Dollar figures throughout are Canadian dollars, reflecting Nexus's Ontario base.*

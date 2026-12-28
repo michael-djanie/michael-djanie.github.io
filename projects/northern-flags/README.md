@@ -27,4 +27,4 @@ Given how much conversion improves after a second page view, I'd look first at w
 
 ---
 
-*Dashboard screenshot above. The cleaning log, data dictionary and cleaned dataset are also in this folder; the original Power BI file is linked separately given its size.*
+*Dashboard screenshot above. The [cleaning log, data dictionary, cleaned data and Excel pivot dashboard](Northern_Flags_GA4_Cleaning_and_Dashboard.xlsx) are one workbook, as tabs, in this folder, alongside the [Power BI file](Website_Performance_Northern_Flags_Ltd_2025.pbix) the screenshot above is taken from.*

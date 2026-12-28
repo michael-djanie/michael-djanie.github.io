@@ -31,4 +31,4 @@ I'd suggest running the payments-to-bookings `FULL OUTER JOIN` as a standing mon
 
 ---
 
-*Full commented SQL is in this folder, including the original step-by-step reasoning behind each query.*
+*Full commented [SQL](grand_stay_hotel_queries.sql) is in this folder, including the original step-by-step reasoning behind each query, alongside the [database backup](Grand_Stay_Hotel_Dataset.backup) it runs against.*
